@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://fix3dstl.com/favicon-48.png" height="14" alt="Fix3DSTL Logo"/> [Fix3DSTL](https://github.com/CharlieLZ/fix3dstl-3d-print-benchmark) - Hosted Streamable HTTP Remote MCP server (`https://fix3dstl.com/mcp`) and MIT preflight CLI for 3D printing: inspects STL/3MF printability, Bambu Studio AMS purge waste, and Tinkercad `<25MB` limits with zero uploads.
 
 <br />
 
